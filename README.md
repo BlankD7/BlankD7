@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+#### Undergraduate student of China University of Mining and Technology.
+##### Major in Control Engineering.
 <!--
 **BlankD7/BlankD7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
